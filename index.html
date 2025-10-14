@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ajay Ganta — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent1:#7c3aed;
+      --accent2:#06b6d4;
+      --glass-bg: rgba(255,255,255,0.03);
+      --glass-border: rgba(255,255,255,0.05);
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: radial-gradient(1200px 600px at 10% 20%, rgba(124,58,237,0.10), transparent 10%),
+                  radial-gradient(900px 500px at 90% 80%, rgba(6,182,212,0.05), transparent 6%),
+                  linear-gradient(180deg,#071028 0%, #071326 50%, #061226 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      scroll-behavior:smooth;
+      padding-bottom:80px;
+    }
+    .container{max-width:var(--maxw); margin:0 auto; padding:28px 20px;}
+    header{position:sticky; top:0; z-index:60; backdrop-filter:blur(6px);
+      background:linear-gradient(180deg, rgba(6,10,18,0.6), rgba(6,10,18,0.35));
+      border-bottom:1px solid rgba(255,255,255,0.03);
+    }
+    .nav-inner{display:flex; align-items:center; justify-content:space-between; max-width:var(--maxw); margin:0 auto; padding:12px 20px;}
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit;}
+    .logo{width:44px; height:44px; border-radius:10px; background:linear-gradient(135deg,var(--accent1),var(--accent2)); display:flex; align-items:center; justify-content:center; font-weight:800; color:white; box-shadow:0 8px 30px rgba(124,58,237,0.08); font-size:18px;}
+    nav a{color:var(--muted); text-decoration:none; margin:0 10px; font-weight:600; font-size:14px; padding:8px 10px; border-radius:8px}
+    nav a:hover{color:#fff; background:rgba(255,255,255,0.02)}
+    nav a.active{color:white; box-shadow:inset 0 -2px 0 var(--accent2);}
+    .nav-right{display:flex; gap:12px; align-items:center;}
+    .btn {display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:10px; font-weight:700; text-decoration:none; cursor:pointer;}
+    .btn-resume{background:linear-gradient(90deg,var(--accent2),var(--accent1)); color:#021028; box-shadow:0 6px 20px rgba(6,182,212,0.08); border:none}
+    .btn-hire{background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted);}
+
+    /* HERO */
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:28px; align-items:center; padding:48px 0;}
+    .eyebrow{display:inline-block; padding:6px 10px; background:linear-gradient(90deg, rgba(124,58,237,0.16), rgba(6,182,212,0.08)); color:var(--accent2); border-radius:999px; font-size:13px; font-weight:700;}
+    h1{font-size:40px; line-height:1.02; margin-top:14px; margin-bottom:10px; letter-spacing:-0.4px;}
+    h1 .name-glow{background:linear-gradient(90deg,var(--accent2),var(--accent1)); -webkit-background-clip:text; background-clip:text; color:transparent; padding-right:6px; display:inline-block;}
+    .lead{color:var(--muted); max-width:70ch; margin-top:10px; font-size:15px;}
+    .hero-ctas{margin-top:20px; display:flex; gap:12px; align-items:center;}
+    .kpis{display:flex; gap:18px; margin-top:22px; flex-wrap:wrap;}
+    .kpi{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.03); padding:10px 14px; border-radius:12px; min-width:120px;}
+    .kpi strong{display:block; font-size:18px}
+    .device{width:100%; max-width:420px; background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:22px; padding:18px; border:1px solid rgba(255,255,255,0.04); box-shadow: 0 20px 60px rgba(2,6,23,0.6); transform:translateY(0); transition:transform .6s cubic-bezier(.2,.9,.3,1);}
+    .device img{display:block; width:100%; height:320px; object-fit:cover; border-radius:12px;}
+    @keyframes float {0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+    .device{animation: float 6s ease-in-out infinite;}
+
+    /* Cards & sections */
+    section.card {margin-top:40px; background:var(--glass-bg); border:1px solid var(--glass-border); border-radius:14px; padding:20px; box-shadow:0 8px 30px rgba(124,58,237,0.06);}
+    .section-title{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;}
+    .section-title h2{margin:0; font-size:20px;}
+    .section-sub{color:var(--muted); font-size:14px}
+
+    /* About & skills */
+    .about-grid{display:grid; grid-template-columns:2fr 1fr; gap:22px; align-items:start}
+    .bio{color:var(--muted); line-height:1.6}
+    .skills-grid{display:grid; gap:12px}
+    .skill-row{display:flex; align-items:center; gap:12px; justify-content:space-between}
+    .skill-name{font-weight:700; min-width:120px}
+    .progress{flex:1; height:10px; background:rgba(255,255,255,0.04); border-radius:999px; overflow:hidden}
+    .progress > i{display:block; height:100%; background:linear-gradient(90deg,var(--accent2),var(--accent1)); border-radius:999px; width:40%}
+
+    /* Projects */
+    .projects-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin-top:12px}
+    .project-card{border-radius:14px; overflow:hidden; position:relative; cursor:pointer; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.03); transition: transform .35s cubic-bezier(.25,.8,.25,1), box-shadow .35s cubic-bezier(.25,.8,.25,1);}
+    .project-card:hover{transform:translateY(-12px) rotateZ(1deg); box-shadow: 0 40px 70px rgba(2,6,23,0.6);}
+    .project-media img{width:100%; height:160px; object-fit:cover; display:block}
+    .project-body{padding:14px}
+    .project-title{font-weight:700; margin-bottom:6px}
+    .project-desc{color:var(--muted); font-size:14px; margin-bottom:8px}
+    .badges{display:flex; gap:8px; flex-wrap:wrap}
+    .badge{font-size:12px; padding:6px 8px; border-radius:999px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.03); color:var(--muted)}
+
+    /* Services */
+    .services-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:12px;}
+    .service-card{background:var(--glass-bg); border:1px solid var(--glass-border); padding:18px; border-radius:14px; text-align:center; transition: transform .3s ease;}
+    .service-card:hover{transform:translateY(-10px);}
+    .service-icon{font-size:32px; margin-bottom:10px; color:var(--accent2);}
+
+    /* Experience & Certificates */
+    .timeline{position:relative; margin-top:20px;}
+    .timeline::before{content:''; position:absolute; left:10px; top:0; width:2px; height:100%; background:var(--accent2);}
+    .timeline-item{position:relative; padding-left:40px; margin-bottom:20px;}
+    .timeline-item::before{content:''; position:absolute; left:2px; width:16px; height:16px; border-radius:50%; background:var(--accent2); top:2px;}
+
+    /* Testimonials */
+    .testimonial-card{background:var(--glass-bg); border:1px solid var(--glass-border); padding:18px; border-radius:14px; margin-bottom:12px;}
+    .testimonial-name{font-weight:700; margin-top:6px; font-size:14px; color:var(--accent2);}
+
+    /* Contact */
+    .contact-layout{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:12px}
+    form {background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px; border-radius:12px; border:1px solid rgba(255,255,255,0.03)}
+    label{display:block; font-size:13px; margin-bottom:6px; color:var(--muted)}
+    input,textarea{width:100%; padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit; outline:none}
+    button.send{margin-top:12px; background:linear-gradient(90deg,var(--accent2),var(--accent1)); color:#021028; border:none; padding:10px 14px; font-weight:700; border-radius:10px; cursor:pointer}
+
+    footer{margin-top:36px; text-align:center; color:var(--muted); font-size:14px}
+
+    .reveal{opacity:0; transform:translateY(18px) scale(.995); transition:all .7s cubic-bezier(.2,.9,.3,1)}
+    .reveal.revealed{opacity:1; transform:none}
+
+    @media (max-width:1000px){ .hero{grid-template-columns:1fr} .hero-right{order:-1} }
+    @media (max-width:680px){
+      nav a{display:none}
+      .about-grid{grid-template-columns:1fr}
+      .contact-layout{grid-template-columns:1fr}
+      .device img{height:260px}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Ajay - Home">
+        <div class="logo">A</div>
+        <div>
+          <div style="font-weight:700">Ajay Ganta</div>
+          <div style="font-size:12px; color:var(--muted); margin-top:2px">UI/UX & Full-Stack • Open to internships & roles</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a class="btn btn-hire" href="#contact">Hire Me</a>
+        <a class="btn btn-resume" href="assects/Ajay-Resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section id="home" class="hero reveal" aria-label="home section">
+      <div class="hero-left">
+        <span class="eyebrow">Open to opportunities</span>
+        <h1>Hi, I'm <span class="name-glow">Ajay Ganta</span><br>
+          <small style="font-size:18px; font-weight:600; color:var(--muted)">
+            I am <span id="role-text">UI/UX Designer</span>
+          </small>
+        </h1>
+
+        <p class="lead">
+          B.Tech 3rd-year student specializing in UI/UX design and frontend development.
+          Proficient in Figma, HTML, CSS, JavaScript and building responsive, user-focused experiences.
+          Completed UI/UX internship at Cognifyz Technologies and built multiple web and IoT projects.
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-resume" href="assects/Ajay-Resume.pdf" download>Download Resume</a>
+          <a class="btn btn-hire" href="#contact">Let's Talk</a>
+        </div>
+
+        <div class="kpis" style="margin-top:18px">
+          <div class="kpi"><strong>UI/UX Internship</strong><span style="color:var(--muted); font-size:13px">Cognifyz Technologies (06/2025 – 07/2025)</span></div>
+          <div class="kpi"><strong>Domain</strong><span style="color:var(--muted); font-size:13px">UI/UX, Frontend, IoT</span></div>
+          <div class="kpi"><strong>Location</strong><span style="color:var(--muted); font-size:13px">Vizianagaram, Andhra Pradesh</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="device" role="img" aria-label="project preview">
+          <img src="assects/Resume-pic.png" alt="Ajay project preview (replace)">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card reveal">
+      <div class="section-title">
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="bio">
+          I am a passionate UI/UX designer and frontend developer, dedicated to creating intuitive and engaging digital experiences.
+          I enjoy solving complex problems through clean and creative design solutions. Currently, I am exploring cyber security and IoT projects.
+        </div>
+        <div class="skills-grid">
+          <div class="skill-row"><span class="skill-name">UI/UX Design</span><div class="progress"><i style="width:90%"></i></div></div>
+          <div class="skill-row"><span class="skill-name">Frontend Development</span><div class="progress"><i style="width:85%"></i></div></div>
+          <div class="skill-row"><span class="skill-name">JavaScript</span><div class="progress"><i style="width:80%"></i></div></div>
+          <div class="skill-row"><span class="skill-name">Cyber Security</span><div class="progress"><i style="width:50%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="card reveal">
+      <div class="section-title">
+        <h2>What I Do</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card"><div class="service-icon">🎨</div><h3>UI/UX Design</h3><p>Wireframing, Prototyping, User Flows, Usability Testing.</p></div>
+        <div class="service-card"><div class="service-icon">💻</div><h3>Frontend Development</h3><p>HTML, CSS, JavaScript, React, Responsive Design.</p></div>
+        <div class="service-card"><div class="service-icon">🔐</div><h3>Cyber Security</h3><p>Basic pentesting, vulnerability analysis, and security best practices.</p></div>
+        <div class="service-card"><div class="service-icon">🌐</div><h3>IoT Projects</h3><p>AI-based automation, sensor integration, Raspberry Pi and ESP32 systems.</p></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card reveal">
+      <div class="section-title">
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-media"><img src="assects/project1.png" alt="Project 1"></div>
+          <div class="project-body">
+            <a href="https://ajayganta5253.github.io/Tic-Tac-Toe/" style="color: rgb(184, 186, 226); text-decoration: none;"><h3 class="project-title">🔗Tic Tac Toe Game</h3></a>
+            <p class="project-desc"> Developed a fully functional and interactive Tic Tac Toe game . - Implemented game logic, turn-based player control, and win condition detection with smooth UI transitions. - Applied responsive design principles to ensure a consistent experience across desktop and mobile devices. - Enhanced UI with clean layout and intuitive interaction for a seamless user experience.</p>
+            <div class="badges"><span class="badge">HTML</span><span class="badge">css</span><span class="badge">JavaScript</span></div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-media"><img src="assects/project2.png" alt="Project 2"></div>
+          <div class="project-body">
+            <a href="https://www.figma.com/proto/CNb9OR4bXErtuUDGSlim6o/QuickBite-%E2%80%93-Food-Delivery-App-Landing-PageQuickBite-%E2%80%93-Food-Delivery-App-Landing-PageQuickBite-%E2%80%93-Food?node-id=0-395" style="color: rgb(184, 184, 229); text-decoration: none;"><h3 class="project-title">🔗QuickBite -  Food Delivery App Landing Page</h3></a>
+            <p class="project-desc"> Designed a responsive and visually engaging landing page for a fictional food delivery app named QuickBite. - Focused on modern UI principles, including a clean layout, consistent typography, and brand-appropriate color palette. - Landing page features a welcoming hero section, popular food categories, promotional highlights, and a clear call-to-action for users to explore or place orders</p>
+            <div class="badges"><span class="badge">UI/UX</span><span class="badge">Figma</span><span class="badge">Prototyping</span><span class="badge">Design</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-media"><img src="assects/project3.png" alt="Project 3"></div>
+          <div class="project-body">
+            <a href="https://ajayganta5253.github.io/Tic-Tac-Toe/" style="color: rgb(184, 186, 226); text-decoration: none;"><h3 class="project-title">🔗AgriConnect: Farmer-Consumer Web Portal (Mini Project)</h3></a>
+            <p class="project-desc">Developed a mini project website to connect farmers and consumers directly, aiming to streamline product availability and communication. - Created a responsive frontend interface using HTML and CSS, with intuitive design and contact forms for easy interaction. - Gained practical experience in web development and understanding user needs in the agricultural sector</p>
+            <div class="badges"><span class="badge">HTML</span><span class="badge">css</span><span class="badge">JavaScript</span></div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-media"><img src="assects/project4.png" alt="Project 4"></div>
+          <div class="project-body">
+            <a href="" style="color: rgb(184, 184, 229); text-decoration: none;"><h3 class="project-title">🔗 Plant Disease Detection and Smart Pesticide Control</h3></a>
+            <p class="project-desc">Designed and developed an intelligent system that identifies plant diseases in real time through image analysis and automates pesticide spraying based on infection severity. The solution improves crop health, minimizes chemical usage, enables smarter farm management, and promotes sustainable precision agriculture practices.</p>
+<div class="badges">
+  <span class="badge">IoT</span>
+  <span class="badge">Machine Learning</span>
+  <span class="badge">Cloud</span>
+  <span class="badge">Raspberry Pi</span>
+  <span class="badge">ESP32</span>
+</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="card reveal">
+      <div class="section-title"><h2>Certificates</h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><strong><a href="assects/intern1.png" style="color: rgb(184, 184, 229); text-decoration: none;"> UI/UX Internship - Cognifyz Technologies</a></strong><span style="color:var(--muted); font-size:13px">June 2025 – July 2025</span></div>
+        <div class="timeline-item"><strong>Frontend Development - FreeCodeCamp</strong><span style="color:var(--muted); font-size:13px">March 2025</span></div>
+        <div class="timeline-item"><strong>Cyber Security Basics - Coursera</strong><span style="color:var(--muted); font-size:13px">April 2025</span></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="card reveal">
+      <div class="section-title"><h2>Testimonials</h2></div>
+      <div class="testimonial-card"><p>"Ajay is a highly creative designer and a very dedicated developer. Loved working with him!"</p><div class="testimonial-name">– Mentor, Cognifyz</div></div>
+      <div class="testimonial-card"><p>"Impressive skills and professionalism. Delivered excellent project outcomes."</p><div class="testimonial-name">– Project Supervisor</div></div>
+    </section>
+
+    <!-- CONTACT -->
+  <section id="contact" class="card reveal">
+  <div class="section-title">
+    <h2>Contact Me</h2>
+  </div>
+  <div class="contact-layout">
+    <form action="https://formsubmit.co/ajaysmile811@gmail.com" method="POST">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <!-- Optional: Redirect to a thank-you page -->
+      <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+
+      <!-- Optional: Customize email subject -->
+      <input type="hidden" name="_subject" value="New Contact Form Submission">
+
+      <!-- Optional: Send auto-response -->
+      <input type="hidden" name="_autoresponse" value="Thank you for reaching out! We'll get back to you soon.">
+
+      <button type="submit" class="send">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer>© <span id="year"></span> Ajay Ganta. All Rights Reserved.</footer>
+
+  <script>
+    // YEAR
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // NAV LINK ACTIVE ON SCROLL
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = Array.from(document.querySelectorAll('main section'));
+    function setActiveLink(){
+      const top = window.scrollY + 140;
+      let current = sections[0];
+      for(const s of sections){
+        if(s.offsetTop <= top) current = s;
+      }
+      navLinks.forEach(l => l.classList.remove('active'));
+      const activeLink = document.querySelector(`.nav-link[href="#${current.id}"]`);
+      if(activeLink) activeLink.classList.add('active');
+    }
+    window.addEventListener('scroll', setActiveLink);
+
+    // HERO ROLE ANIMATION
+    const roles = ["UI/UX Designer", "Frontend Developer", "Cyber Security"];
+    let roleIndex = 0;
+    const roleEl = document.getElementById('role-text');
+    function animateRoles() {
+      roleEl.textContent = roles[roleIndex];
+      roleIndex = (roleIndex + 1) % roles.length;
+    }
+    setInterval(animateRoles, 3000);
+    animateRoles();
+
+    // REVEAL ELEMENTS ON SCROLL
+    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.15});
+    revealElements.forEach(el => observer.observe(el));
+
+    // STAGGERED PROJECT CARD REVEAL
+    const projectCards = document.querySelectorAll('.project-card');
+    projectCards.forEach((card, i) => {
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            setTimeout(() => entry.target.classList.add('revealed'), i*150);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, {threshold:0.12});
+      obs.observe(card);
+    });
+  </script>
+
+</body>
+</html>
