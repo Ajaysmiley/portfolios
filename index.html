@@ -1,14 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Ajay Ganta — Portfolio</title>
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ajay Ganta — Computer Science undergraduate interested in software development, cybersecurity and IoT.">
+<title>Ajay Ganta | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
     :root{
       --bg:#0f1724;
       --card:#0b1220;
@@ -124,255 +121,70 @@
       .contact-layout{grid-template-columns:1fr}
       .device img{height:260px}
     }
-  </style>
-</head>
-<body>
-
-  <header>
-    <div class="nav-inner">
-      <a href="#home" class="brand" aria-label="Ajay - Home">
-        <div class="logo">A</div>
-        <div>
-          <div style="font-weight:700">Ajay Ganta</div>
-          <div style="font-size:12px; color:var(--muted); margin-top:2px">Software Development Engineer (SDE) | Cybersecurity & IoT Enthusiast • Open to internships & roles</div>
-        </div>
-      </a>
-
-      <nav aria-label="Main Navigation">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#services" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#certificates" class="nav-link">Certificates</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <div class="nav-right">
-        <a class="btn btn-hire" href="#contact">Hire Me</a>
-        <a class="btn btn-resume" href="assects/All_resume.pdf" download>Download Resume</a>
-      </div>
-    </div>
-  </header>
-
-  <main class="container">
-    <!-- HERO -->
-    <section id="home" class="hero reveal" aria-label="home section">
-  <div class="hero-left">
-    <span class="eyebrow">Open to internship opportunities</span>
-    <h1>Hi, I'm <span class="name-glow">Ajay Ganta</span><br>
-      <small style="font-size:18px; font-weight:600; color:var(--muted)">
-        I am <span id="role-text">
-          Software Development Engineer (SDE) | Cybersecurity & IoT (Foundational)
-        </span>
-      </small>
-
-        </h1>
-
-        <p class="lead">
-B.Tech 3rd-year student targeting Software Development Engineer roles with experience in frontend development and IoT-based projects. Proficient in HTML, CSS, and JavaScript, with foundational knowledge of cybersecurity and secure coding practices.        </p>
-
-        <div class="hero-ctas">
-          <a class="btn btn-resume" href="assects/Ajay-Resume.pdf" download>Download Resume</a>
-          <a class="btn btn-hire" href="#contact">Let's Talk</a>
-        </div>
-
-        <div class="kpis" style="margin-top:18px">
-          <div class="kpi"><strong>UI/UX Internship</strong><span style="color:var(--muted); font-size:13px">Cognifyz Technologies (06/2025 – 07/2025)</span></div>
-          <div class="kpi"><strong>Domain</strong><span style="color:var(--muted); font-size:13px">Software Development Engineer (SDE) | Cybersecurity & IoT Enthusiast</span></div>
-          <div class="kpi"><strong>Location</strong><span style="color:var(--muted); font-size:13px">Vizianagaram, Andhra Pradesh</span></div>
-        </div>
-      </div>
-
-      <div class="hero-right">
-        <div class="device" role="img" aria-label="project preview">
-          <img src="assects/Resume-pic.png" alt="Ajay project preview (replace)">
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-   <section id="about" class="card">
-  <div class="section-title"><h2>About Me</h2></div>
-  <p class="lead">
-    Software Development Engineer (SDE) with hands-on experience in frontend engineering, basic system design, and IoT-based systems. Actively building skills in cybersecurity with a focus on secure coding and system reliability.
-  </p>
-</section>
-
-    <!-- SERVICES -->
-    <section id="services" class="card reveal">
-      <div class="section-title">
-        <h2>What I Do</h2>
-      </div>
-      <div class="services-grid">
-        <div class="service-card"><div class="service-icon">💻</div><h3>Software Development</h3><p>Building responsive web applications using HTML, CSS, and JavaScript with focus on functionality, clean code, and application logic.</p></div>
-        <div class="service-card"><div class="service-icon">🔐</div><h3>IoT Systems </h3><p>Developing IoT-based solutions involving sensor integration, data processing, and device control using ESP32 and Raspberry Pi.</p></div>
-        <div class="service-card"><div class="service-icon">🌐</div><h3>Cybersecurity (Foundational)</h3><p>Understanding secure coding practices, basic vulnerability analysis, and web application security fundamentals.</p></div>
-        <div class="service-card"><div class="service-icon">🎨</div><h3>UI/UX Design(Basic)</h3><p>Applied UI/UX principles such as wireframing, prototyping, and usability basics to support better product design.
-</p></div>
-
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="card reveal">
-      <div class="section-title">
-        <h2>Projects</h2>
-      </div>
-        <div class="project-card">
-          <div class="project-media"><img src="assects/project4.png" alt="Project 4"></div>
-          <div class="project-body">
-            <a href="" style="color: rgb(184, 184, 229); text-decoration: none;"><h3 class="project-title">🔗 Plant Disease Detection and Smart Pesticide Control</h3></a>
-            <p class="project-desc">Designed and developed an intelligent system that identifies plant diseases in real time through image analysis and automates pesticide spraying based on infection severity. The solution improves crop health, minimizes chemical usage, enables smarter farm management, and promotes sustainable precision agriculture practices.</p>
-<div class="badges">
-  <span class="badge">IoT</span>
-  <span class="badge">Machine Learning</span>
-  <span class="badge">Cloud</span>
-  <span class="badge">Raspberry Pi</span>
-  <span class="badge">ESP32</span>
-</div>
-          </div>
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-media"><img src="assects/project3.png" alt="Project 3"></div>
-          <div class="project-body">
-            <a href="https://ajayganta5253.github.io/Tic-Tac-Toe/" style="color: rgb(184, 186, 226); text-decoration: none;"><h3 class="project-title">Attack Detection Using AI (Ongoing))</h3></a>
-            <p class="project-desc">Developing an AI-based attack detection system using Python and Deep Q-Networks (DQN) to identify False Data Injection Attacks (FDIA) in EV motor control systems. Focused on modeling system states, training a reinforcement learning agent to detect abnormal behavior, and evaluating detection performance in simulated environments.</p>
-            <div class="badges"><span class="badge">Python</span><span class="badge">Reinforcement Learning</span><span class="badge">Deep Q-Networks (DQN)</span><span class="badge">Simulation-Based Evaluation</span></div>
-          </div>
-        </div>
-      </div>  
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-media"><img src="assects/project1.png" alt="Project 1"></div>
-          <div class="project-body">
-            <a href="https://ajayganta5253.github.io/Tic-Tac-Toe/" style="color: rgb(184, 186, 226); text-decoration: none;"><h3 class="project-title">🔗Tic Tac Toe Game</h3></a>
-            <p class="project-desc"> Developed a fully functional and interactive Tic Tac Toe game . - Implemented game logic, turn-based player control, and win condition detection with smooth UI transitions. - Applied responsive design principles to ensure a consistent experience across desktop and mobile devices. - Enhanced UI with clean layout and intuitive interaction for a seamless user experience.</p>
-            <div class="badges"><span class="badge">HTML</span><span class="badge">css</span><span class="badge">JavaScript</span></div>
-          </div>
-        </div>
-                <div class="project-card">
-          <div class="project-media"><img src="assects/project2.png" alt="Project 2"></div>
-          <div class="project-body">
-            <a href="https://www.figma.com/proto/CNb9OR4bXErtuUDGSlim6o/QuickBite-%E2%80%93-Food-Delivery-App-Landing-PageQuickBite-%E2%80%93-Food-Delivery-App-Landing-PageQuickBite-%E2%80%93-Food?node-id=0-395" style="color: rgb(184, 184, 229); text-decoration: none;"><h3 class="project-title">🔗QuickBite -  Food Delivery App Landing Page</h3></a>
-            <p class="project-desc"> Designed a responsive and visually engaging landing page for a fictional food delivery app named QuickBite. - Focused on modern UI principles, including a clean layout, consistent typography, and brand-appropriate color palette. - Landing page features a welcoming hero section, popular food categories, promotional highlights, and a clear call-to-action for users to explore or place orders</p>
-            <div class="badges"><span class="badge">UI/UX</span><span class="badge">Figma</span><span class="badge">Prototyping</span><span class="badge">Design</span></div>
-          </div>
-        </div>
-      </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CERTIFICATES -->
-    <section id="certificates" class="card reveal">
-      <div class="section-title"><h2>Certificates</h2></div>
-      <div class="timeline">
-        <div class="timeline-item"><strong><a href="assects/bucks_internship.pdf" style="color: rgb(184, 184, 229); text-decoration: none;"> BLACKBUCKS EDUCATION INTERNSHIPS -Cyber Defense & Security Analyst </a></strong><span style="color:var(--muted); font-size:13px">June 2025 – July 2025</span></div>
-        <div class="timeline-item"><strong><a href="assects/intern1.png" style="color: rgb(184, 184, 229); text-decoration: none;"> UI/UX Internship - Cognifyz Technologies</a></strong><span style="color:var(--muted); font-size:13px">June 2025 – July 2025</span></div>
-        <div class="timeline-item"><strong><a href="assects/hackerthon.png" style="color: rgb(184, 184, 229); text-decoration: none;">HACKOVERFLOW-2K23 Winners </a></strong><span style="color:var(--muted); font-size:13px"></span></div>
-        <div class="timeline-item"><strong><a href="https://lnkd.in/d4eCqyqR" style="color: rgb(184, 184, 229); text-decoration: none;">OPSWAT Cybersecurity Fundamentals Associate (OCFA) </a></strong><span style="color:var(--muted); font-size:13px"></span></div>
-        <div class="timeline-item"><strong><a href="assects/cpp.png" style="color: rgb(184, 184, 229); text-decoration: none;"> Introduction to C++ </a></strong><span style="color:var(--muted); font-size:13px"></span></div>
-        <div class="timeline-item"><strong><a href="assects/cisco.png" style="color: rgb(184, 184, 229); text-decoration: none;">Introduction to Cybersecurity -Cisco</a></strong><span style="color:var(--muted); font-size:13px"></span></div>
-        <div class="timeline-item"><strong><a href="https://lnkd.in/g-7yca8Q" style="color: rgb(184, 184, 229); text-decoration: none;">Introduction to Python -Linkedin learning </a></strong><span style="color:var(--muted); font-size:13px"></span></div>
-
-      </div>
-    </section>
-
-    <!-- TESTIMONIALS -->
-    <section id="testimonials" class="card reveal">
-      <div class="section-title"><h2>Testimonials</h2></div>
-      <div class="testimonial-card"><p>"Ajay is a highly creative designer and a very dedicated developer. Loved working with him!"</p><div class="testimonial-name">– Mentor, Cognifyz</div></div>
-      <div class="testimonial-card"><p>"Impressive skills and professionalism. Delivered excellent project outcomes."</p><div class="testimonial-name">– Project Supervisor</div></div>
-    </section>
-
-    <!-- CONTACT -->
-  <section id="contact" class="card reveal">
-<div class="container">
-  <h1>FormSubmit Demo</h1>
-  <form target="_blank" action="https://formsubmit.co/ajay.ganta5253@email.com" method="POST">
-    <div class="form-group">
-      <div class="form-row">
-        <div class="col">
-          <input type="text" name="name" class="form-control" placeholder="Full Name" required>
-        </div>
-        <div class="col">
-          <input type="email" name="email" class="form-control" placeholder="Email Address" required>
-        </div>
-      </div>
-    </div>
-    <div class="form-group">
-      <textarea placeholder="Your Message" class="form-control" name="message" rows="10" required></textarea>
-    </div>
-    <button type="submit" class="btn btn-lg btn-dark btn-block">Submit Form</button>
-  </form>
-</div>
-</section>
-
-
-  </main>
-
-  <footer>© <span id="year"></span> Ajay Ganta. All Rights Reserved.</footer>
-
-  <script>
-    // YEAR
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // NAV LINK ACTIVE ON SCROLL
-    const navLinks = document.querySelectorAll('.nav-link');
-    const sections = Array.from(document.querySelectorAll('main section'));
-    function setActiveLink(){
-      const top = window.scrollY + 140;
-      let current = sections[0];
-      for(const s of sections){
-        if(s.offsetTop <= top) current = s;
-      }
-      navLinks.forEach(l => l.classList.remove('active'));
-      const activeLink = document.querySelector(`.nav-link[href="#${current.id}"]`);
-      if(activeLink) activeLink.classList.add('active');
-    }
-    window.addEventListener('scroll', setActiveLink);
-
-    // HERO ROLE ANIMATION
-    const roles = ["Software Development (SDE)", "IoT Systems", "Cybersecurity"];
-    let roleIndex = 0;
-    const roleEl = document.getElementById('role-text');
-    function animateRoles() {
-      roleEl.textContent = roles[roleIndex];
-      roleIndex = (roleIndex + 1) % roles.length;
-    }
-    setInterval(animateRoles, 3000);
-    animateRoles();
-
-    // REVEAL ELEMENTS ON SCROLL
-    const revealElements = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if(entry.isIntersecting){
-          entry.target.classList.add('revealed');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {threshold:0.15});
-    revealElements.forEach(el => observer.observe(el));
-
-    // STAGGERED PROJECT CARD REVEAL
-    const projectCards = document.querySelectorAll('.project-card');
-    projectCards.forEach((card, i) => {
-      const obs = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if(entry.isIntersecting){
-            setTimeout(() => entry.target.classList.add('revealed'), i*150);
-            obs.unobserve(entry.target);
-          }
-        });
-      }, {threshold:0.12});
-      obs.observe(card);
-    });
-  </script>
-
-</body>
-</html>
-
-
-
+  
+    .skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+    .skill-card{padding:16px;border:1px solid var(--glass-border);border-radius:12px;background:rgba(255,255,255,.02)}
+    .skill-card h3{font-size:15px;margin:0 0 10px}.skill-chips{display:flex;flex-wrap:wrap;gap:7px}
+    .skill-chip{font-size:12px;padding:5px 9px;border-radius:99px;background:rgba(255,255,255,.04);border:1px solid var(--glass-border);color:var(--muted)}
+    .experience-item{padding:15px 0;border-bottom:1px solid var(--glass-border)}.experience-item:last-child{border-bottom:0}
+    .experience-meta{color:var(--accent2);font-size:13px;font-weight:600}.experience-item p{color:var(--muted);margin:7px 0 0;line-height:1.6}
+    .projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card{cursor:default}.project-card:hover{transform:translateY(-5px) rotateZ(0)}
+    .project-media img{height:190px}.project-placeholder{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(6,182,212,.15));font-size:42px}
+    .project-link{display:inline-block;color:var(--accent2);font-size:13px;font-weight:600;text-decoration:none;margin-top:10px}
+    .nav-toggle{display:none;background:transparent;border:1px solid var(--glass-border);color:#e6eef8;border-radius:9px;padding:8px 11px;font-size:18px}
+    .nav-links{display:flex;align-items:center;flex-wrap:wrap;justify-content:center}
+    .nav-inner{gap:16px}.brand-copy{max-width:390px}
+    @media(max-width:1000px){.nav-inner{flex-wrap:wrap}.brand-copy{max-width:320px}.nav-links{order:3;width:100%;justify-content:center}.hero{grid-template-columns:1fr 340px}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){.nav-inner{flex-wrap:nowrap}.nav-toggle{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;padding:12px 20px;background:rgba(6,10,18,.97);border-bottom:1px solid var(--glass-border);flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-links a{display:block;margin:3px 0}.nav-right .btn-hire{display:none}.brand-copy{max-width:220px}.brand-copy .tagline{display:none}.projects-grid,.skills-grid{grid-template-columns:1fr}.hero{padding:32px 0}.device img{height:260px}}
+</style>
+</head><body>
+<header><div class="nav-inner">
+<a href="#home" class="brand" aria-label="Ajay Ganta home"><div class="logo">A</div><div class="brand-copy"><div style="font-weight:700">Ajay Ganta</div><div class="tagline" style="font-size:12px;color:var(--muted);margin-top:2px">Software Development | Cybersecurity | IoT · Open to internships and entry-level roles</div></div></a>
+<nav class="nav-links" id="navLinks" aria-label="Main Navigation"><a href="#home" class="nav-link active">Home</a><a href="#about" class="nav-link">About</a><a href="#skills" class="nav-link">Skills</a><a href="#projects" class="nav-link">Projects</a><a href="#experience" class="nav-link">Experience</a><a href="#certificates" class="nav-link">Certificates</a><a href="#contact" class="nav-link">Contact</a></nav>
+<div class="nav-right"><a class="btn btn-hire" href="#contact">Hire Me</a><a class="btn btn-resume" href="assects/All_resume.pdf" download>Download Resume</a><button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+</div></header>
+<main class="container">
+<section id="home" class="hero" aria-label="Home section">
+<div class="hero-left"><span class="eyebrow">Open to internship and entry-level opportunities</span>
+<h1>Hi, I'm <span class="name-glow">Ajay Ganta</span><br><small style="font-size:18px;font-weight:600;color:var(--muted)">Computer Science Undergraduate</small></h1>
+<p class="lead">B.Tech undergraduate at SRKR Engineering College with hands-on experience in web applications, AI-based systems, and IoT projects. Proficient in C++ with knowledge of Python, Java, web technologies, and software development fundamentals. Interested in solving practical, real-world problems.</p>
+<div class="hero-ctas"><a class="btn btn-resume" href="assects/All_resume.pdf" download>Download Resume</a><a class="btn btn-hire" href="#projects">View Projects</a></div>
+<div class="kpis"><div class="kpi"><strong>B.Tech</strong><span>2023–2027</span></div><div class="kpi"><strong>SRKR Engineering College</strong><span>Bhimavaram, Andhra Pradesh</span></div><div class="kpi"><strong>Location</strong><span>Vizianagaram, India</span></div></div>
+</div><div class="hero-right"><div class="device"><img src="assects/Resume-pic.png" alt="Ajay Ganta profile photo"></div></div></section>
+<section id="about" class="card"><div class="section-title"><h2>About Me</h2></div><p class="bio">I am a Computer Science undergraduate at SRKR Engineering College, graduating in 2027. My interests include software development, cybersecurity, and IoT systems. Through internships and project work, I have explored UI/UX design, cyber defense concepts, machine-learning-based applications, and hardware-integrated solutions. I enjoy learning by building and improving practical projects.</p><p class="bio"><strong>Education:</strong> Bachelor of Technology – Computer Science and Engineering, SRKR Engineering College, 2023–2027.</p></section>
+<section id="skills" class="card"><div class="section-title"><h2>Technical Skills</h2><span class="section-sub">Skills listed in my resume</span></div><div class="skills-grid">
+<div class="skill-card"><h3>Programming Languages</h3><div class="skill-chips"><span class="skill-chip">C++</span><span class="skill-chip">Python</span><span class="skill-chip">Java</span></div></div>
+<div class="skill-card"><h3>Web Technologies</h3><div class="skill-chips"><span class="skill-chip">HTML</span><span class="skill-chip">CSS</span><span class="skill-chip">JavaScript</span></div></div>
+<div class="skill-card"><h3>Database</h3><div class="skill-chips"><span class="skill-chip">SQL Fundamentals</span></div></div>
+<div class="skill-card"><h3>Core Concepts</h3><div class="skill-chips"><span class="skill-chip">DSA Fundamentals</span><span class="skill-chip">OOP</span></div></div>
+<div class="skill-card"><h3>Tools</h3><div class="skill-chips"><span class="skill-chip">Git</span><span class="skill-chip">GitHub</span><span class="skill-chip">VS Code</span><span class="skill-chip">Linux</span><span class="skill-chip">Figma</span><span class="skill-chip">Blender</span><span class="skill-chip">Wireshark</span><span class="skill-chip">Nmap</span><span class="skill-chip">VirtualBox</span></div></div>
+<div class="skill-card"><h3>Technical Areas</h3><div class="skill-chips"><span class="skill-chip">IoT</span><span class="skill-chip">Cybersecurity</span><span class="skill-chip">Networking</span><span class="skill-chip">Basic Machine Learning</span></div></div></div></section>
+<section id="projects" class="card"><div class="section-title"><h2>Projects</h2></div><div class="projects-grid">
+<div class="project-card"><div class="project-placeholder">🛡️</div><div class="project-body"><div class="project-title">SafeEscalate – AI-Powered Fraud Detection Framework</div><p class="project-desc">Developing a fraud detection framework using predictive analysis and uncertainty estimation. Implementing risk-based transaction decisions through Approve, Review, and Block policies.</p><div class="badges"><span class="badge">Python</span><span class="badge">Machine Learning</span><span class="badge">Fraud Detection</span><span class="badge">Uncertainty Estimation</span></div><span class="experience-meta">Ongoing</span></div></div>
+<div class="project-card"><div class="project-media"><img src="assects/project4.png" alt="Plant disease detection and smart pesticide control"></div><div class="project-body"><div class="project-title">AI-Based Plant Disease Detection System (SIH)</div><p class="project-desc">Developed an AI-based prototype to detect plant diseases using leaf images and machine learning. Applied image preprocessing and integrated image-based prediction with microcontroller-based hardware for targeted pesticide spraying.</p><div class="badges"><span class="badge">Python</span><span class="badge">CNN</span><span class="badge">IoT</span><span class="badge">Raspberry Pi</span><span class="badge">ESP32</span></div></div></div>
+<div class="project-card"><div class="project-placeholder">📡</div><div class="project-body"><div class="project-title">Real-Time Cyber Incident Monitoring Tool</div><p class="project-desc">Developed a tool to collect and aggregate cyber incident information from multiple sources into a centralized monitoring interface. Added filtering by severity, category, and geographical region, with a dashboard to visualize threats and incident patterns.</p><div class="badges"><span class="badge">Python</span><span class="badge">Web Technologies</span><span class="badge">Cybersecurity</span></div></div></div>
+<div class="project-card"><div class="project-media"><img src="assects/project1.png" alt="Tic Tac Toe game"></div><div class="project-body"><div class="project-title">Tic Tac Toe Game</div><p class="project-desc">Built an interactive browser-based game with turn-based player control, win-condition detection, and a responsive interface for desktop and mobile screens.</p><div class="badges"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span></div><a class="project-link" href="https://ajayganta5253.github.io/Tic-Tac-Toe/" target="_blank" rel="noopener">View live project ↗</a></div></div>
+<div class="project-card"><div class="project-media"><img src="assects/project2.png" alt="QuickBite food delivery landing page"></div><div class="project-body"><div class="project-title">QuickBite – Food Delivery Landing Page</div><p class="project-desc">Designed a landing page concept for a food delivery application, focusing on clear navigation, consistent typography, food categories, promotional highlights, and calls to action.</p><div class="badges"><span class="badge">Figma</span><span class="badge">UI/UX</span><span class="badge">Prototyping</span></div><a class="project-link" href="https://www.figma.com/proto/CNb9OR4bXErtuUDGSlim6o/QuickBite-%E2%80%93-Food-Delivery-App-Landing-PageQuickBite-%E2%80%93-Food-Delivery-App-Landing-PageQuickBite-%E2%80%93-Food?node-id=0-395" target="_blank" rel="noopener">View prototype ↗</a></div></div>
+</div></section>
+<section id="experience" class="card"><div class="section-title"><h2>Experience</h2></div><div class="experience-item"><strong>UI/UX Design Intern – Cognifyz Technologies</strong><div class="experience-meta">June 2025 – July 2025 · Remote</div><p>Designed wireframes and interactive user interface prototypes using Figma. Applied user-centered design principles to improve interface usability, navigation, and user flows.</p></div><div class="experience-item"><strong>Cyber Defense &amp; Security Analyst Intern – Blackbucks Education Pvt. Ltd.</strong><div class="experience-meta">May 2026 – July 2026 · Virtual</div><p>Completed an 8-week internship focused on Cyber Defense and Security Analyst training, gaining exposure to cybersecurity concepts and industry-oriented security practices.</p></div></section>
+<section id="certificates" class="card"><div class="section-title"><h2>Certifications &amp; Achievements</h2></div><div class="timeline">
+<div class="timeline-item"><strong>BLACKBUCKS EDUCATION – Cyber Defense &amp; Security Analyst Internship</strong><span class="experience-meta">May 2026 – July 2026</span></div>
+<div class="timeline-item"><strong>UI/UX Internship – Cognifyz Technologies</strong><span class="experience-meta">June 2025 – July 2025</span></div>
+<div class="timeline-item"><strong>OPSWAT Cybersecurity Fundamentals Associate (OCFA)</strong></div>
+<div class="timeline-item"><strong>Cybersecurity – Cisco Networking Academy</strong></div>
+<div class="timeline-item"><strong>Introduction to C++ – SoloLearn</strong></div>
+<div class="timeline-item"><strong>Learning Python – LinkedIn Learning</strong></div>
+<div class="timeline-item"><strong>Winner – Best Junior Team, HackOverflow-2K23, SRKR Coding Club</strong></div>
+<div class="timeline-item"><strong>Event Organizer – JAITRA 2K26</strong></div>
+<div class="timeline-item"><strong>Event Organizer – SRKR Trophy 2026 (Boxing)</strong></div>
+</div></section>
+<section id="contact" class="card"><div class="section-title"><h2>Contact</h2><span class="section-sub">Let's connect</span></div><div class="contact-layout"><div><p class="bio">Interested in internships, entry-level opportunities, and collaborating on practical technology projects.</p><p><strong>Email:</strong> <a href="mailto:ajay.ganta5253@gmail.com">ajay.ganta5253@gmail.com</a></p><p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ajay-ganta-/" target="_blank" rel="noopener">Ajay Ganta</a></p><p><strong>GitHub:</strong> <a href="https://github.com/ajayganta5253" target="_blank" rel="noopener">ajayganta5253</a></p></div><form action="https://formsubmit.co/ajay.ganta5253@gmail.com" method="POST"><input type="hidden" name="_subject" value="Portfolio contact – Ajay Ganta"><input type="hidden" name="_captcha" value="true"><label>Name<input type="text" name="name" placeholder="Your name" required></label><label>Email<input type="email" name="email" placeholder="Your email" required></label><label>Message<textarea name="message" rows="5" placeholder="Your message" required></textarea></label><button class="send" type="submit">Send Message</button></form></div></section>
+</main><footer>© <span id="year"></span> Ajay Ganta. All Rights Reserved.</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const toggle=document.getElementById('navToggle'),nav=document.getElementById('navLinks');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
+const sections=[...document.querySelectorAll('main section')],links=[...document.querySelectorAll('.nav-link')];
+function active(){let current='home';for(const s of sections){if(s.getBoundingClientRect().top<170)current=s.id;}links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));}window.addEventListener('scroll',active,{passive:true});active();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');observer.unobserve(e.target);}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script></body></html>
